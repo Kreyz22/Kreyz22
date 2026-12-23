@@ -5,7 +5,9 @@
 </picture>
 </p>
 
-Soy desarrollador web front-end de Argentina y aprendí por mi cuenta, haciendo proyectos propios. Lo que más disfruto es llevar 3D y animación al navegador. También cuido la parte que se nota menos: que la página se pueda usar con teclado, que vaya bien en el móvil y que no ahogue a un equipo modesto.
+Hola, soy Kreyz, desarrollador front-end de Argentina. Me gusta que una página se mueva y responda: animaciones que siguen tu scroll, escenas 3D que puedes recorrer, algún que otro shader. Uso sobre todo JavaScript, Three.js y GSAP, y lo aprendí por mi cuenta, proyecto a proyecto.
+
+También me importa que funcione para cualquiera: con teclado, en el móvil y en una computadora con unos cuantos años.
 
 **Busco un puesto junior o proyectos freelance, en remoto.** Si tienes algo en mente, escríbeme a [velazquezxd1@gmail.com](mailto:velazquezxd1@gmail.com).
 
@@ -58,6 +60,8 @@ De momento solo el código de Criatura es público. Si otro proyecto te da curio
 
 ## In English
 
-I'm a front-end developer from Argentina, and I taught myself by building my own projects. What I enjoy most is bringing 3D and animation to the browser. I also look after the parts people notice less: keyboard access, a good mobile experience, and pages that don't choke a modest computer.
+Hi, I'm Kreyz, a front-end developer from Argentina. I like pages that move and respond: animations that follow your scroll, 3D scenes you can wander through, the odd shader. I mostly use JavaScript, Three.js and GSAP, and I taught myself one project at a time.
+
+I also care that it works for anyone: with a keyboard, on a phone, and on a computer that has been around for a few years.
 
 I'm looking for a junior role or freelance work, remotely. If you have something in mind, write to me at [velazquezxd1@gmail.com](mailto:velazquezxd1@gmail.com).
